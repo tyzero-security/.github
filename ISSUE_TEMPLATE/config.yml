@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability (Private)
+    url: https://github.com/tyzero-security/.github/blob/main/SECURITY.md
+    about: Read our security policy and report vulnerabilities privately instead of opening a public issue.
+  - name: Responsible use and disclaimer
+    url: https://github.com/tyzero-security/.github/blob/main/DISCLAIMER.md
+    about: Read authorized-use guidelines before running TyZero Security tools.

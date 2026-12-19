@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a practical improvement or new capability.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem does this solve during authorized assessments or defensive workflows?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe how you envision the feature working (CLI flags, output format, configuration, etc.).
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This request fits defensive assessment, inventory, or authorized security research (not automatic exploitation or evasion).
+          required: true
