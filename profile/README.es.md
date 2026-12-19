@@ -10,7 +10,7 @@ Creado y mantenido por [TyZero](https://github.com/TyronZero).
 
 | Herramienta | Lenguaje | Propósito | Estado |
 |---|---|---|---|
-| [tyrecon](https://github.com/TyronZero/tyrecon) | Go | Reconocimiento de subdominios, inventario de activos e informes PDF/HTML para dominios autorizados | Activo (v0.x) |
+| [tyrecon](https://github.com/tyzero-security/tyrecon) | Go | Reconocimiento de subdominios, inventario de activos e informes PDF/HTML para dominios autorizados | Activo (v0.x) |
 
 Nuevas herramientas de código abierto (en Go y Rust, entre otros lenguajes) se publicarán aquí a medida que alcancen un estado estable y documentado.
 

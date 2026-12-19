@@ -10,7 +10,7 @@ Created and maintained by [TyZero](https://github.com/TyronZero).
 
 | Tool | Language | Purpose | Status |
 |---|---|---|---|
-| [tyrecon](https://github.com/TyronZero/tyrecon) | Go | Subdomain reconnaissance, asset inventory, and PDF/HTML reporting for authorized domains | Active (v0.x) |
+| [tyrecon](https://github.com/tyzero-security/tyrecon) | Go | Subdomain reconnaissance, asset inventory, and PDF/HTML reporting for authorized domains | Active (v0.x) |
 
 Additional open-source tools (including Go and Rust CLI utilities) are published here as they reach a stable, documented release state.
 
